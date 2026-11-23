@@ -1,0 +1,30 @@
+grupo,revisadas,correctas,incorrectas,dudosas,pct_correctas,IC95_inf,IC95_sup
+TOTAL,300,285,0,15,95.0,91.9,96.9
+Clear Plastic,96,82,0,14,85.4,77.0,91.1
+Formazine,108,107,0,1,99.1,94.9,99.8
+Kaolin,96,96,0,0,100.0,96.2,100.0
+Clear Plastic 0 NTU,12,12,0,0,100.0,75.7,100.0
+Clear Plastic 1 NTU,12,10,0,2,83.3,55.2,95.3
+Clear Plastic 2.5 NTU,12,10,0,2,83.3,55.2,95.3
+Clear Plastic 4 NTU,12,10,0,2,83.3,55.2,95.3
+Clear Plastic 5 NTU,12,10,0,2,83.3,55.2,95.3
+Clear Plastic 7.5 NTU,12,10,0,2,83.3,55.2,95.3
+Clear Plastic 10 NTU,12,10,0,2,83.3,55.2,95.3
+Clear Plastic 40 NTU,12,10,0,2,83.3,55.2,95.3
+Formazine 0 NTU,12,12,0,0,100.0,75.7,100.0
+Formazine 0.5 NTU,12,12,0,0,100.0,75.7,100.0
+Formazine 1 NTU,12,12,0,0,100.0,75.7,100.0
+Formazine 2.5 NTU,12,12,0,0,100.0,75.7,100.0
+Formazine 4 NTU,12,12,0,0,100.0,75.7,100.0
+Formazine 5 NTU,12,11,0,1,91.7,64.6,98.5
+Formazine 7.5 NTU,12,12,0,0,100.0,75.7,100.0
+Formazine 10 NTU,12,12,0,0,100.0,75.7,100.0
+Formazine 40 NTU,12,12,0,0,100.0,75.7,100.0
+Kaolin 0 NTU,12,12,0,0,100.0,75.7,100.0
+Kaolin 1 NTU,12,12,0,0,100.0,75.7,100.0
+Kaolin 2.5 NTU,12,12,0,0,100.0,75.7,100.0
+Kaolin 4 NTU,12,12,0,0,100.0,75.7,100.0
+Kaolin 5 NTU,12,12,0,0,100.0,75.7,100.0
+Kaolin 7.5 NTU,12,12,0,0,100.0,75.7,100.0
+Kaolin 10 NTU,12,12,0,0,100.0,75.7,100.0
+Kaolin 40 NTU,12,12,0,0,100.0,75.7,100.0

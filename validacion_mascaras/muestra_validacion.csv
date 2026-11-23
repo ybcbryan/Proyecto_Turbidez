@@ -1,0 +1,301 @@
+id,fuente,nivel_ntu,archivo,frame,ok,motivo,ruta
+M001,Clear Plastic,0.0,10.jpg,10,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/0/0/10.jpg
+M002,Clear Plastic,0.0,14.jpg,14,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/0/0/14.jpg
+M003,Clear Plastic,0.0,24.jpg,24,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/0/0/24.jpg
+M004,Clear Plastic,0.0,43.jpg,43,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/0/0/43.jpg
+M005,Clear Plastic,0.0,52.jpg,52,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/0/0/52.jpg
+M006,Clear Plastic,0.0,66.jpg,66,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/0/0/66.jpg
+M007,Clear Plastic,0.0,73.jpg,73,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/0/0/73.jpg
+M008,Clear Plastic,0.0,89.jpg,89,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/0/0/89.jpg
+M009,Clear Plastic,0.0,104.jpg,104,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/0/0/104.jpg
+M010,Clear Plastic,0.0,113.jpg,113,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/0/0/113.jpg
+M011,Clear Plastic,0.0,130.jpg,130,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/0/0/130.jpg
+M012,Clear Plastic,0.0,143.jpg,143,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/0/0/143.jpg
+M013,Clear Plastic,1.0,12.jpg,12,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/1/1/12.jpg
+M014,Clear Plastic,1.0,20.jpg,20,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/1/1/20.jpg
+M015,Clear Plastic,1.0,50.jpg,50,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/1/1/50.jpg
+M016,Clear Plastic,1.0,59.jpg,59,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/1/1/59.jpg
+M017,Clear Plastic,1.0,65.jpg,65,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/1/1/65.jpg
+M018,Clear Plastic,1.0,73.jpg,73,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/1/1/73.jpg
+M019,Clear Plastic,1.0,95.jpg,95,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/1/1/95.jpg
+M020,Clear Plastic,1.0,109.jpg,109,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/1/1/109.jpg
+M021,Clear Plastic,1.0,142.jpg,142,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/1/1/142.jpg
+M022,Clear Plastic,1.0,156.jpg,156,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/1/1/156.jpg
+M023,Clear Plastic,1.0,160.jpg,160,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/1/1/160.jpg
+M024,Clear Plastic,1.0,178.jpg,178,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/1/1/178.jpg
+M025,Clear Plastic,2.5,10.jpg,10,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/2.5/2.5/10.jpg
+M026,Clear Plastic,2.5,17.jpg,17,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/2.5/2.5/17.jpg
+M027,Clear Plastic,2.5,30.jpg,30,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/2.5/2.5/30.jpg
+M028,Clear Plastic,2.5,41.jpg,41,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/2.5/2.5/41.jpg
+M029,Clear Plastic,2.5,58.jpg,58,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/2.5/2.5/58.jpg
+M030,Clear Plastic,2.5,75.jpg,75,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/2.5/2.5/75.jpg
+M031,Clear Plastic,2.5,88.jpg,88,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/2.5/2.5/88.jpg
+M032,Clear Plastic,2.5,90.jpg,90,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/2.5/2.5/90.jpg
+M033,Clear Plastic,2.5,100.jpg,100,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/2.5/2.5/100.jpg
+M034,Clear Plastic,2.5,116.jpg,116,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/2.5/2.5/116.jpg
+M035,Clear Plastic,2.5,131.jpg,131,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/2.5/2.5/131.jpg
+M036,Clear Plastic,2.5,144.jpg,144,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/2.5/2.5/144.jpg
+M037,Clear Plastic,4.0,1.jpg,1,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/4/4/1.jpg
+M038,Clear Plastic,4.0,15.jpg,15,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/4/4/15.jpg
+M039,Clear Plastic,4.0,25.jpg,25,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/4/4/25.jpg
+M040,Clear Plastic,4.0,34.jpg,34,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/4/4/34.jpg
+M041,Clear Plastic,4.0,54.jpg,54,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/4/4/54.jpg
+M042,Clear Plastic,4.0,67.jpg,67,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/4/4/67.jpg
+M043,Clear Plastic,4.0,87.jpg,87,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/4/4/87.jpg
+M044,Clear Plastic,4.0,105.jpg,105,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/4/4/105.jpg
+M045,Clear Plastic,4.0,108.jpg,108,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/4/4/108.jpg
+M046,Clear Plastic,4.0,126.jpg,126,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/4/4/126.jpg
+M047,Clear Plastic,4.0,130.jpg,130,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/4/4/130.jpg
+M048,Clear Plastic,4.0,145.jpg,145,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/4/4/145.jpg
+M049,Clear Plastic,5.0,2.jpg,2,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/5/5/2.jpg
+M050,Clear Plastic,5.0,20.jpg,20,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/5/5/20.jpg
+M051,Clear Plastic,5.0,38.jpg,38,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/5/5/38.jpg
+M052,Clear Plastic,5.0,48.jpg,48,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/5/5/48.jpg
+M053,Clear Plastic,5.0,60.jpg,60,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/5/5/60.jpg
+M054,Clear Plastic,5.0,66.jpg,66,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/5/5/66.jpg
+M055,Clear Plastic,5.0,82.jpg,82,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/5/5/82.jpg
+M056,Clear Plastic,5.0,92.jpg,92,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/5/5/92.jpg
+M057,Clear Plastic,5.0,120.jpg,120,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/5/5/120.jpg
+M058,Clear Plastic,5.0,124.jpg,124,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/5/5/124.jpg
+M059,Clear Plastic,5.0,148.jpg,148,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/5/5/148.jpg
+M060,Clear Plastic,5.0,153.jpg,153,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/5/5/153.jpg
+M061,Clear Plastic,7.5,7.jpg,7,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/7.5/7.5/7.jpg
+M062,Clear Plastic,7.5,23.jpg,23,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/7.5/7.5/23.jpg
+M063,Clear Plastic,7.5,32.jpg,32,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/7.5/7.5/32.jpg
+M064,Clear Plastic,7.5,51.jpg,51,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/7.5/7.5/51.jpg
+M065,Clear Plastic,7.5,68.jpg,68,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/7.5/7.5/68.jpg
+M066,Clear Plastic,7.5,88.jpg,88,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/7.5/7.5/88.jpg
+M067,Clear Plastic,7.5,91.jpg,91,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/7.5/7.5/91.jpg
+M068,Clear Plastic,7.5,103.jpg,103,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/7.5/7.5/103.jpg
+M069,Clear Plastic,7.5,114.jpg,114,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/7.5/7.5/114.jpg
+M070,Clear Plastic,7.5,119.jpg,119,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/7.5/7.5/119.jpg
+M071,Clear Plastic,7.5,130.jpg,130,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/7.5/7.5/130.jpg
+M072,Clear Plastic,7.5,143.jpg,143,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/7.5/7.5/143.jpg
+M073,Clear Plastic,10.0,4.jpg,4,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/10/10/4.jpg
+M074,Clear Plastic,10.0,21.jpg,21,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/10/10/21.jpg
+M075,Clear Plastic,10.0,40.jpg,40,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/10/10/40.jpg
+M076,Clear Plastic,10.0,51.jpg,51,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/10/10/51.jpg
+M077,Clear Plastic,10.0,66.jpg,66,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/10/10/66.jpg
+M078,Clear Plastic,10.0,77.jpg,77,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/10/10/77.jpg
+M079,Clear Plastic,10.0,80.jpg,80,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/10/10/80.jpg
+M080,Clear Plastic,10.0,97.jpg,97,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/10/10/97.jpg
+M081,Clear Plastic,10.0,108.jpg,108,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/10/10/108.jpg
+M082,Clear Plastic,10.0,113.jpg,113,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/10/10/113.jpg
+M083,Clear Plastic,10.0,137.jpg,137,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/10/10/137.jpg
+M084,Clear Plastic,10.0,148.jpg,148,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/10/10/148.jpg
+M085,Clear Plastic,40.0,9.jpg,9,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/40/40/9.jpg
+M086,Clear Plastic,40.0,25.jpg,25,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/40/40/25.jpg
+M087,Clear Plastic,40.0,26.jpg,26,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/40/40/26.jpg
+M088,Clear Plastic,40.0,40.jpg,40,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/40/40/40.jpg
+M089,Clear Plastic,40.0,48.jpg,48,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/40/40/48.jpg
+M090,Clear Plastic,40.0,62.jpg,62,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/40/40/62.jpg
+M091,Clear Plastic,40.0,76.jpg,76,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/40/40/76.jpg
+M092,Clear Plastic,40.0,87.jpg,87,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/40/40/87.jpg
+M093,Clear Plastic,40.0,105.jpg,105,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/40/40/105.jpg
+M094,Clear Plastic,40.0,114.jpg,114,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/40/40/114.jpg
+M095,Clear Plastic,40.0,132.jpg,132,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/40/40/132.jpg
+M096,Clear Plastic,40.0,150.jpg,150,True,OK,WaTur-Water-Turbidity-Dataset-main/Clear Plastic/40/40/150.jpg
+M097,Formazine,0.0,75.jpg,75,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0/75.jpg
+M098,Formazine,0.0,313.jpg,313,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0/313.jpg
+M099,Formazine,0.0,449.jpg,449,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0/449.jpg
+M100,Formazine,0.0,695.jpg,695,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0/695.jpg
+M101,Formazine,0.0,806.jpg,806,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0/806.jpg
+M102,Formazine,0.0,866.jpg,866,False,ROI_MUY_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Formazine/0/866.jpg
+M103,Formazine,0.0,910.jpg,910,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0/910.jpg
+M104,Formazine,0.0,1002.jpg,1002,False,ROI_MUY_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Formazine/0/1002.jpg
+M105,Formazine,0.0,1207.jpg,1207,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0/1207.jpg
+M106,Formazine,0.0,1412.jpg,1412,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0/1412.jpg
+M107,Formazine,0.0,1552.jpg,1552,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0/1552.jpg
+M108,Formazine,0.0,1804.jpg,1804,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0/1804.jpg
+M109,Formazine,0.5,13.jpg,13,False,HETEROGENEA,WaTur-Water-Turbidity-Dataset-main/Formazine/0.5/13.jpg
+M110,Formazine,0.5,50.jpg,50,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0.5/50.jpg
+M111,Formazine,0.5,213.jpg,213,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0.5/213.jpg
+M112,Formazine,0.5,238.jpg,238,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0.5/238.jpg
+M113,Formazine,0.5,360.jpg,360,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0.5/360.jpg
+M114,Formazine,0.5,568.jpg,568,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0.5/568.jpg
+M115,Formazine,0.5,696.jpg,696,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0.5/696.jpg
+M116,Formazine,0.5,773.jpg,773,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0.5/773.jpg
+M117,Formazine,0.5,919.jpg,919,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0.5/919.jpg
+M118,Formazine,0.5,987.jpg,987,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0.5/987.jpg
+M119,Formazine,0.5,1153.jpg,1153,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0.5/1153.jpg
+M120,Formazine,0.5,1245.jpg,1245,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/0.5/1245.jpg
+M121,Formazine,1.0,104.jpg,104,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/1/104.jpg
+M122,Formazine,1.0,136.jpg,136,False,CONTRASTE_BAJO,WaTur-Water-Turbidity-Dataset-main/Formazine/1/136.jpg
+M123,Formazine,1.0,170.jpg,170,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/1/170.jpg
+M124,Formazine,1.0,295.jpg,295,False,AREA_GRANDE,WaTur-Water-Turbidity-Dataset-main/Formazine/1/295.jpg
+M125,Formazine,1.0,360.jpg,360,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/1/360.jpg
+M126,Formazine,1.0,403.jpg,403,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/1/403.jpg
+M127,Formazine,1.0,483.jpg,483,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/1/483.jpg
+M128,Formazine,1.0,638.jpg,638,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/1/638.jpg
+M129,Formazine,1.0,760.jpg,760,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/1/760.jpg
+M130,Formazine,1.0,914.jpg,914,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/1/914.jpg
+M131,Formazine,1.0,1033.jpg,1033,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/1/1033.jpg
+M132,Formazine,1.0,1149.jpg,1149,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/1/1149.jpg
+M133,Formazine,2.5,98.jpg,98,False,CONTRASTE_BAJO,WaTur-Water-Turbidity-Dataset-main/Formazine/2.5/98.jpg
+M134,Formazine,2.5,99.jpg,99,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Formazine/2.5/99.jpg
+M135,Formazine,2.5,105.jpg,105,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/2.5/105.jpg
+M136,Formazine,2.5,294.jpg,294,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/2.5/294.jpg
+M137,Formazine,2.5,441.jpg,441,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/2.5/441.jpg
+M138,Formazine,2.5,582.jpg,582,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/2.5/582.jpg
+M139,Formazine,2.5,870.jpg,870,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/2.5/870.jpg
+M140,Formazine,2.5,1006.jpg,1006,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/2.5/1006.jpg
+M141,Formazine,2.5,1268.jpg,1268,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/2.5/1268.jpg
+M142,Formazine,2.5,1448.jpg,1448,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/2.5/1448.jpg
+M143,Formazine,2.5,1619.jpg,1619,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/2.5/1619.jpg
+M144,Formazine,2.5,1814.jpg,1814,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/2.5/1814.jpg
+M145,Formazine,4.0,18.jpg,18,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/4/18.jpg
+M146,Formazine,4.0,350.jpg,350,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/4/350.jpg
+M147,Formazine,4.0,408.jpg,408,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/4/408.jpg
+M148,Formazine,4.0,544.jpg,544,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/4/544.jpg
+M149,Formazine,4.0,639.jpg,639,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Formazine/4/639.jpg
+M150,Formazine,4.0,728.jpg,728,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/4/728.jpg
+M151,Formazine,4.0,797.jpg,797,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Formazine/4/797.jpg
+M152,Formazine,4.0,957.jpg,957,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/4/957.jpg
+M153,Formazine,4.0,1260.jpg,1260,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/4/1260.jpg
+M154,Formazine,4.0,1314.jpg,1314,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/4/1314.jpg
+M155,Formazine,4.0,1464.jpg,1464,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/4/1464.jpg
+M156,Formazine,4.0,1746.jpg,1746,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/4/1746.jpg
+M157,Formazine,5.0,15.jpg,15,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/5/15.jpg
+M158,Formazine,5.0,197.jpg,197,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/5/197.jpg
+M159,Formazine,5.0,427.jpg,427,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/5/427.jpg
+M160,Formazine,5.0,545.jpg,545,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/5/545.jpg
+M161,Formazine,5.0,877.jpg,877,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/5/877.jpg
+M162,Formazine,5.0,1014.jpg,1014,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/5/1014.jpg
+M163,Formazine,5.0,1254.jpg,1254,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/5/1254.jpg
+M164,Formazine,5.0,1266.jpg,1266,False,AREA_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Formazine/5/1266.jpg
+M165,Formazine,5.0,1267.jpg,1267,False,AREA_GRANDE,WaTur-Water-Turbidity-Dataset-main/Formazine/5/1267.jpg
+M166,Formazine,5.0,1357.jpg,1357,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/5/1357.jpg
+M167,Formazine,5.0,1550.jpg,1550,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/5/1550.jpg
+M168,Formazine,5.0,1739.jpg,1739,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/5/1739.jpg
+M169,Formazine,7.5,164.jpg,164,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/7.5/164.jpg
+M170,Formazine,7.5,238.jpg,238,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/7.5/238.jpg
+M171,Formazine,7.5,389.jpg,389,False,AREA_GRANDE,WaTur-Water-Turbidity-Dataset-main/Formazine/7.5/389.jpg
+M172,Formazine,7.5,531.jpg,531,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/7.5/531.jpg
+M173,Formazine,7.5,577.jpg,577,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/7.5/577.jpg
+M174,Formazine,7.5,759.jpg,759,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/7.5/759.jpg
+M175,Formazine,7.5,886.jpg,886,False,ROI_MUY_PEQUENA,WaTur-Water-Turbidity-Dataset-main/Formazine/7.5/886.jpg
+M176,Formazine,7.5,953.jpg,953,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/7.5/953.jpg
+M177,Formazine,7.5,1259.jpg,1259,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/7.5/1259.jpg
+M178,Formazine,7.5,1314.jpg,1314,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/7.5/1314.jpg
+M179,Formazine,7.5,1591.jpg,1591,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/7.5/1591.jpg
+M180,Formazine,7.5,1736.jpg,1736,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/7.5/1736.jpg
+M181,Formazine,10.0,1913.jpg,1913,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/10/1913.jpg
+M182,Formazine,10.0,1979.jpg,1979,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/10/1979.jpg
+M183,Formazine,10.0,2220.jpg,2220,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/10/2220.jpg
+M184,Formazine,10.0,2283.jpg,2283,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/10/2283.jpg
+M185,Formazine,10.0,2508.jpg,2508,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/10/2508.jpg
+M186,Formazine,10.0,2697.jpg,2697,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/10/2697.jpg
+M187,Formazine,10.0,2869.jpg,2869,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/10/2869.jpg
+M188,Formazine,10.0,3032.jpg,3032,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/10/3032.jpg
+M189,Formazine,10.0,3069.jpg,3069,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/10/3069.jpg
+M190,Formazine,10.0,3303.jpg,3303,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/10/3303.jpg
+M191,Formazine,10.0,3430.jpg,3430,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/10/3430.jpg
+M192,Formazine,10.0,3603.jpg,3603,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/10/3603.jpg
+M193,Formazine,40.0,123.jpg,123,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/40/123.jpg
+M194,Formazine,40.0,251.jpg,251,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/40/251.jpg
+M195,Formazine,40.0,333.jpg,333,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/40/333.jpg
+M196,Formazine,40.0,535.jpg,535,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/40/535.jpg
+M197,Formazine,40.0,652.jpg,652,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/40/652.jpg
+M198,Formazine,40.0,865.jpg,865,False,AREA_GRANDE,WaTur-Water-Turbidity-Dataset-main/Formazine/40/865.jpg
+M199,Formazine,40.0,908.jpg,908,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/40/908.jpg
+M200,Formazine,40.0,998.jpg,998,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/40/998.jpg
+M201,Formazine,40.0,1116.jpg,1116,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/40/1116.jpg
+M202,Formazine,40.0,1241.jpg,1241,False,AREA_GRANDE,WaTur-Water-Turbidity-Dataset-main/Formazine/40/1241.jpg
+M203,Formazine,40.0,1312.jpg,1312,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/40/1312.jpg
+M204,Formazine,40.0,1519.jpg,1519,True,OK,WaTur-Water-Turbidity-Dataset-main/Formazine/40/1519.jpg
+M205,Kaolin,0.0,9.jpg,9,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/0/0/9.jpg
+M206,Kaolin,0.0,30.jpg,30,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/0/0/30.jpg
+M207,Kaolin,0.0,39.jpg,39,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/0/0/39.jpg
+M208,Kaolin,0.0,60.jpg,60,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/0/0/60.jpg
+M209,Kaolin,0.0,82.jpg,82,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/0/0/82.jpg
+M210,Kaolin,0.0,88.jpg,88,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/0/0/88.jpg
+M211,Kaolin,0.0,100.jpg,100,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/0/0/100.jpg
+M212,Kaolin,0.0,128.jpg,128,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/0/0/128.jpg
+M213,Kaolin,0.0,143.jpg,143,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/0/0/143.jpg
+M214,Kaolin,0.0,155.jpg,155,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/0/0/155.jpg
+M215,Kaolin,0.0,176.jpg,176,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/0/0/176.jpg
+M216,Kaolin,0.0,195.jpg,195,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/0/0/195.jpg
+M217,Kaolin,1.0,19.jpg,19,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/1/1/19.jpg
+M218,Kaolin,1.0,27.jpg,27,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/1/1/27.jpg
+M219,Kaolin,1.0,60.jpg,60,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/1/1/60.jpg
+M220,Kaolin,1.0,80.jpg,80,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/1/1/80.jpg
+M221,Kaolin,1.0,106.jpg,106,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/1/1/106.jpg
+M222,Kaolin,1.0,123.jpg,123,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/1/1/123.jpg
+M223,Kaolin,1.0,158.jpg,158,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/1/1/158.jpg
+M224,Kaolin,1.0,174.jpg,174,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/1/1/174.jpg
+M225,Kaolin,1.0,220.jpg,220,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/1/1/220.jpg
+M226,Kaolin,1.0,235.jpg,235,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/1/1/235.jpg
+M227,Kaolin,1.0,256.jpg,256,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/1/1/256.jpg
+M228,Kaolin,1.0,276.jpg,276,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/1/1/276.jpg
+M229,Kaolin,2.5,23.jpg,23,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/2.5/2.5/23.jpg
+M230,Kaolin,2.5,38.jpg,38,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/2.5/2.5/38.jpg
+M231,Kaolin,2.5,76.jpg,76,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/2.5/2.5/76.jpg
+M232,Kaolin,2.5,93.jpg,93,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/2.5/2.5/93.jpg
+M233,Kaolin,2.5,127.jpg,127,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/2.5/2.5/127.jpg
+M234,Kaolin,2.5,150.jpg,150,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/2.5/2.5/150.jpg
+M235,Kaolin,2.5,172.jpg,172,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/2.5/2.5/172.jpg
+M236,Kaolin,2.5,188.jpg,188,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/2.5/2.5/188.jpg
+M237,Kaolin,2.5,225.jpg,225,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/2.5/2.5/225.jpg
+M238,Kaolin,2.5,238.jpg,238,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/2.5/2.5/238.jpg
+M239,Kaolin,2.5,278.jpg,278,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/2.5/2.5/278.jpg
+M240,Kaolin,2.5,290.jpg,290,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/2.5/2.5/290.jpg
+M241,Kaolin,4.0,1.jpg,1,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/4/4/1.jpg
+M242,Kaolin,4.0,27.jpg,27,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/4/4/27.jpg
+M243,Kaolin,4.0,61.jpg,61,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/4/4/61.jpg
+M244,Kaolin,4.0,92.jpg,92,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/4/4/92.jpg
+M245,Kaolin,4.0,108.jpg,108,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/4/4/108.jpg
+M246,Kaolin,4.0,147.jpg,147,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/4/4/147.jpg
+M247,Kaolin,4.0,158.jpg,158,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/4/4/158.jpg
+M248,Kaolin,4.0,188.jpg,188,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/4/4/188.jpg
+M249,Kaolin,4.0,210.jpg,210,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/4/4/210.jpg
+M250,Kaolin,4.0,241.jpg,241,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/4/4/241.jpg
+M251,Kaolin,4.0,257.jpg,257,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/4/4/257.jpg
+M252,Kaolin,4.0,302.jpg,302,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/4/4/302.jpg
+M253,Kaolin,5.0,12.jpg,12,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/5/5/12.jpg
+M254,Kaolin,5.0,22.jpg,22,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/5/5/22.jpg
+M255,Kaolin,5.0,31.jpg,31,False,HETEROGENEA,WaTur-Water-Turbidity-Dataset-main/Kaolin/5/5/31.jpg
+M256,Kaolin,5.0,33.jpg,33,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/5/5/33.jpg
+M257,Kaolin,5.0,49.jpg,49,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/5/5/49.jpg
+M258,Kaolin,5.0,59.jpg,59,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/5/5/59.jpg
+M259,Kaolin,5.0,77.jpg,77,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/5/5/77.jpg
+M260,Kaolin,5.0,79.jpg,79,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/5/5/79.jpg
+M261,Kaolin,5.0,94.jpg,94,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/5/5/94.jpg
+M262,Kaolin,5.0,110.jpg,110,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/5/5/110.jpg
+M263,Kaolin,5.0,126.jpg,126,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/5/5/126.jpg
+M264,Kaolin,5.0,140.jpg,140,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/5/5/140.jpg
+M265,Kaolin,7.5,17.jpg,17,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/7.5/7.5/17.jpg
+M266,Kaolin,7.5,49.jpg,49,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/7.5/7.5/49.jpg
+M267,Kaolin,7.5,72.jpg,72,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/7.5/7.5/72.jpg
+M268,Kaolin,7.5,99.jpg,99,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/7.5/7.5/99.jpg
+M269,Kaolin,7.5,110.jpg,110,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/7.5/7.5/110.jpg
+M270,Kaolin,7.5,145.jpg,145,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/7.5/7.5/145.jpg
+M271,Kaolin,7.5,170.jpg,170,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/7.5/7.5/170.jpg
+M272,Kaolin,7.5,193.jpg,193,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/7.5/7.5/193.jpg
+M273,Kaolin,7.5,219.jpg,219,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/7.5/7.5/219.jpg
+M274,Kaolin,7.5,242.jpg,242,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/7.5/7.5/242.jpg
+M275,Kaolin,7.5,265.jpg,265,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/7.5/7.5/265.jpg
+M276,Kaolin,7.5,283.jpg,283,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/7.5/7.5/283.jpg
+M277,Kaolin,10.0,13.jpg,13,False,HETEROGENEA,WaTur-Water-Turbidity-Dataset-main/Kaolin/10/10/13.jpg
+M278,Kaolin,10.0,17.jpg,17,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/10/10/17.jpg
+M279,Kaolin,10.0,88.jpg,88,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/10/10/88.jpg
+M280,Kaolin,10.0,100.jpg,100,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/10/10/100.jpg
+M281,Kaolin,10.0,143.jpg,143,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/10/10/143.jpg
+M282,Kaolin,10.0,167.jpg,167,False,HETEROGENEA,WaTur-Water-Turbidity-Dataset-main/Kaolin/10/10/167.jpg
+M283,Kaolin,10.0,181.jpg,181,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/10/10/181.jpg
+M284,Kaolin,10.0,229.jpg,229,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/10/10/229.jpg
+M285,Kaolin,10.0,297.jpg,297,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/10/10/297.jpg
+M286,Kaolin,10.0,329.jpg,329,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/10/10/329.jpg
+M287,Kaolin,10.0,384.jpg,384,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/10/10/384.jpg
+M288,Kaolin,10.0,405.jpg,405,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/10/10/405.jpg
+M289,Kaolin,40.0,9.jpg,9,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/40/40/9.jpg
+M290,Kaolin,40.0,15.jpg,15,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/40/40/15.jpg
+M291,Kaolin,40.0,24.jpg,24,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/40/40/24.jpg
+M292,Kaolin,40.0,46.jpg,46,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/40/40/46.jpg
+M293,Kaolin,40.0,52.jpg,52,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/40/40/52.jpg
+M294,Kaolin,40.0,63.jpg,63,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/40/40/63.jpg
+M295,Kaolin,40.0,72.jpg,72,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/40/40/72.jpg
+M296,Kaolin,40.0,91.jpg,91,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/40/40/91.jpg
+M297,Kaolin,40.0,99.jpg,99,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/40/40/99.jpg
+M298,Kaolin,40.0,110.jpg,110,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/40/40/110.jpg
+M299,Kaolin,40.0,128.jpg,128,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/40/40/128.jpg
+M300,Kaolin,40.0,140.jpg,140,True,OK,WaTur-Water-Turbidity-Dataset-main/Kaolin/40/40/140.jpg
