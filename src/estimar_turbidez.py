@@ -7,7 +7,7 @@ montaje de entrenamiento (disco oscuro + fondo claro); si no, la rechaza en luga
 inventar un número.
 
 Ejemplos (desde cualquier carpeta):
-  python src/estimar_turbidez.py                     # sin argumentos: corre la demostración
+  python src/estimar_turbidez.py                     # sin argumentos: demostración + imágenes de la carpeta imagenes/
   python src/estimar_turbidez.py foto.jpg            # una imagen
   python src/estimar_turbidez.py a.jpg b.png --salida resultados_demo
   python src/estimar_turbidez.py carpeta_con_imagenes
@@ -37,6 +37,7 @@ from roi_zona_clara import detectar_roi  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parents[1]
 MODELO = RAIZ / "src" / "modelo" / "modelo_turbidez_multifuente.joblib"
+CARPETA_IMAGENES = RAIZ / "imagenes"
 DEMO_CSV = RAIZ / "src" / "resultados_modelos" / "demo_imagenes_multifuente.csv"
 EXTENSIONES = {".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff"}
 
@@ -147,7 +148,12 @@ def main():
         print("Demostración con imágenes del tramo final de cada grabación (no usadas para entrenar):\n")
         trabajos += [(RAIZ / f.ruta, float(f.nivel_ntu), f"{f.fuente} {f.nivel_ntu:g} NTU · {f.archivo}")
                      for _, f in pd.read_csv(DEMO_CSV).iterrows()]
-    trabajos += [(p, None, p.name) for p in listar_imagenes(args.imagenes)]
+    rutas = list(args.imagenes)
+    if not rutas and CARPETA_IMAGENES.is_dir():
+        rutas = [CARPETA_IMAGENES]  # sin argumentos: también revisa la carpeta imagenes/
+        print(f"Además se revisan las imágenes de la carpeta {CARPETA_IMAGENES.name}/ "
+              "(agrega ahí las tuyas):\n")
+    trabajos += [(p, None, p.name) for p in listar_imagenes(rutas)]
 
     errores, aciertos_cat, n_cat = [], 0, 0
     for ruta, real, nombre in trabajos:
