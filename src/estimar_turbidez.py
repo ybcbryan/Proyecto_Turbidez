@@ -39,7 +39,7 @@ RAIZ = Path(__file__).resolve().parents[1]
 MODELO = RAIZ / "src" / "modelo" / "modelo_turbidez_multifuente.joblib"
 CARPETA_IMAGENES = RAIZ / "imagenes"
 DEMO_CSV = RAIZ / "src" / "resultados_modelos" / "demo_imagenes_multifuente.csv"
-EXTENSIONES = {".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff"}
+EXTENSIONES = {".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff", ".webp"}
 
 UMBRAL_CLARA = 1.0    # NTU
 UMBRAL_TURBIA = 4.0   # NTU
@@ -127,6 +127,9 @@ def listar_imagenes(rutas):
         p = Path(r)
         if p.is_dir():
             salida += sorted(f for f in p.iterdir() if f.suffix.lower() in EXTENSIONES)
+            for f in sorted(p.iterdir()):
+                if f.is_file() and f.suffix.lower() not in EXTENSIONES and f.suffix.lower() != ".txt":
+                    print(f"AVISO: {f.name} se ignora (formato no soportado; conviértelo a .jpg o .png)")
         else:
             salida.append(p)
     return salida
